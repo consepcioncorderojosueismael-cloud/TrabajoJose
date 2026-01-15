@@ -1,0 +1,92 @@
+body{
+    background: linear-gradient(270deg, #0aacc5, #b847f5, #0ff);
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+fieldset{
+    background: linear-gradient(270deg, #0aacc5, #b847f5, #0ff);
+    border-radius: 15px;
+    border:none;
+    padding: 30px 40px;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 
+        0 0 15px #0ff,
+        0 0 30px #b3afb6;
+}
+
+img{
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+input{
+    border-radius: 15px;
+    padding: 10px 15px;
+    border:none;
+    margin: 10px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+button{
+    border-radius: 15px;
+    padding: 12px 20px;
+    border:none;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 100%;
+    font-weight: bold;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+.password-box{
+    position: relative;
+}
+
+.ojo{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+h1{
+    background: linear-gradient(90deg, #0aacc5, #551279, rgba(0, 216, 216, 0.434));
+    -webkit-background-clip: text;
+    color: transparent;
+    background-size: 300%;
+    text-decoration: underline;
+
+    opacity: 0;
+    transform: translateY(-10px);
+    animation: entrada 1.5s ease forwards;
+}
+
+
+@keyframes entrada{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (min-width: 768px) {
+    fieldset{
+        padding: 40px 60px;
+        max-width: 400px;
+    }
+}
